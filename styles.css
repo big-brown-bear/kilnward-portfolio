@@ -338,14 +338,14 @@ h1 {
 .map-label {
   fill: var(--ink);
   font-family: var(--body);
-  font-size: 22px;
+  font-size: 18px;
   font-weight: 750;
 }
 
 .map-small {
   fill: var(--ink-soft);
   font-family: var(--body);
-  font-size: 20px;
+  font-size: 15px;
 }
 
 .map-alert {
@@ -968,6 +968,14 @@ h1 {
     width: 100%;
     padding: 17px 15px 13px;
     border-radius: 48% 48% 4px 4px / 12% 12% 4px 4px;
+  }
+
+  .map-label {
+    font-size: 22px;
+  }
+
+  .map-small {
+    font-size: 20px;
   }
 
   .hero-seal {
