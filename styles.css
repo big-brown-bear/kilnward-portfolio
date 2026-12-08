@@ -14,6 +14,7 @@
   --cobalt-deep: #123b63;
   --celadon: #bdcfc4;
   --kiln: #cb572d;
+  --kiln-ink: #91401f;
   --kiln-light: #f4a15e;
   --line: rgba(21, 43, 50, .2);
   --content: 1320px;
@@ -139,7 +140,6 @@ svg {
   max-width: 560px;
 }
 
-.edition,
 .section-index {
   margin: 0;
   color: var(--cobalt);
@@ -221,7 +221,7 @@ h1 {
 }
 
 .text-link span {
-  color: var(--kiln);
+  color: var(--kiln-ink);
 }
 
 .hero-facts {
@@ -252,7 +252,6 @@ h1 {
   border: 1px solid rgba(27, 81, 129, .23);
   border-radius: 47% 47% 5px 5px / 20% 20% 5px 5px;
   background: var(--paper-light);
-  box-shadow: 0 22px 40px rgba(22, 53, 64, .08), 0 3px 9px rgba(22, 53, 64, .05);
 }
 
 .plate-heading,
@@ -339,14 +338,14 @@ h1 {
 .map-label {
   fill: var(--ink);
   font-family: var(--body);
-  font-size: 16px;
+  font-size: 22px;
   font-weight: 750;
 }
 
 .map-small {
   fill: var(--ink-soft);
   font-family: var(--body);
-  font-size: 12px;
+  font-size: 20px;
 }
 
 .map-alert {
@@ -375,7 +374,7 @@ h1 {
   place-content: center;
   border: 1px solid rgba(203, 87, 45, .52);
   border-radius: 50%;
-  color: var(--kiln);
+  color: var(--kiln-ink);
   font-family: var(--display);
   font-size: 17px;
   font-weight: 800;
@@ -511,11 +510,11 @@ h1 {
 .process-desc {
   max-width: 680px;
   color: var(--ink-soft);
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .process-number {
-  color: rgba(27, 81, 129, .45);
+  color: #567384;
   font-family: var(--display);
   font-size: 44px;
   font-weight: 800;
@@ -581,7 +580,7 @@ h1 {
   height: 20px;
   border: 2px solid #d5e4e5;
   border-radius: 50%;
-  box-shadow: 0 6px 0 -1px #203840, 0 8px 0 0 #d5e4e5;
+  box-shadow: inset 0 0 0 5px #203840;
 }
 
 .round-mark span {
@@ -828,7 +827,7 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid rgba(237, 242, 235, .18);
+  padding-block: 8px;
   font-size: 12px;
 }
 
@@ -844,7 +843,7 @@ h1 {
 .controls-sheet > p {
   margin: 13px 0 0;
   color: #d0e1e8;
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .footer {
@@ -931,7 +930,6 @@ h1 {
     max-width: 500px;
   }
 
-  .edition,
   .section-index {
     font-size: 11px;
   }
@@ -959,7 +957,7 @@ h1 {
   .hero-facts {
     margin-top: 26px;
     gap: 8px 13px;
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .hero-facts span + span::before {
@@ -1045,7 +1043,7 @@ h1 {
   }
 
   .process-desc {
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.8;
   }
 
@@ -1081,7 +1079,7 @@ h1 {
 
   .vessel-type {
     grid-column: 2;
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .vessel-row h3 {
@@ -1093,7 +1091,7 @@ h1 {
   .vessel-row p {
     grid-column: 2 / 4;
     grid-row: 3;
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .replay-strip {
@@ -1151,7 +1149,7 @@ h1 {
   .footer p {
     order: 3;
     width: 100%;
-    font-size: 10px;
+    font-size: 11px;
   }
 }
 
